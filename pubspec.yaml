@@ -1,0 +1,11 @@
+name: kunci_sso_sdk
+description: Official Dart/Flutter SDK for Kunci SSO (OAuth 2.0 PKCE).
+version: 1.0.0
+repository: https://github.com/Kunci-Transformasi-Digital/kunci-sso-sdk-dart
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  crypto: ^3.0.3
+  http: ^1.2.0
